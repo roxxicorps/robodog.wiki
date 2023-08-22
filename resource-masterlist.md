@@ -44,8 +44,6 @@ software:
 
 programming go1:
 
-> GO1 C++/Python Tutorials
-
 > [Unitree Go1 C++ and Python Programming with Windows Subsystem for Linux (WSL)](https://youtu.be/-Ag95gOYTCU)
 
 > [wsl_ubuntu_unitree_sdk.tar (dropbox.com)](https://www.dropbox.com/s/ayut7eqlasa8jwz/wsl_ubuntu_unitree_sdk.tar?dl=0)
